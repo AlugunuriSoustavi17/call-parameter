@@ -1,0 +1,22 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>call back</title>
+</head>
+<body>
+    <script>
+function saybye(){
+    console.log("good bye");
+}
+function greet(callback){
+    console.log("hello");
+    callback();
+}
+greet(saybye);
+
+
+
+    </script>
+</body>
+</html>
